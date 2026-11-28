@@ -1,0 +1,76 @@
+# Environment Variables
+.env
+.env.local
+.env.production
+
+Dataset/
+
+thingstodo.txt
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Database
+*.db
+*.sqlite3
+*.sqlite
+
+# Logs
+*.log
+logs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# FastAPI specific
+*.pid
+instance/
+.webassets-cache
+
+.ai
+
+# Trained model binaries (too large for git)
+trained_models/
+
+# Temp files
+monitor_output.txt
+thingstodo.txt
